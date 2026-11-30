@@ -9,6 +9,8 @@ them.
   [drupal.org/project/amunet](https://www.drupal.org/project/amunet)
 - Issue queue:
   [drupal.org/project/issues/amunet](https://www.drupal.org/project/issues/amunet)
+- Documentation:
+  [docs.flashwebcenter.com/amunet](https://docs.flashwebcenter.com/amunet)
 
 
 ## Requirements
@@ -116,7 +118,7 @@ and the name in the `.info.yml` file before you enable it.
 ## Helpful links
 
 - [W3CSS Theme project page](https://www.drupal.org/project/d8w3css)
-- [W3CSS Theme documentation](https://www.drupal.org/node/2866181)
-- [Predefined color themes](https://www.w3css.flashwebcenter.com/w3css-predefined-color-themes)
-- [Amunet demo site](https://www.amunet.flashwebcenter.com/)
+- [W3CSS Theme documentation](https://docs.flashwebcenter.com/w3css-theme)
+- [Predefined color themes](https://w3css.flashwebcenter.com/w3css-theme/color-themes)
+- [Amunet demo site](https://amunet.flashwebcenter.com/)
 - [Amunet issue queue](https://www.drupal.org/project/issues/amunet)
