@@ -34,8 +34,9 @@ class ThemeSettingsSchemaTest extends KernelTestBase {
    *
    * Installing the base theme saves drupal8_w3css_theme.settings, whose schema
    * ships with d8w3css itself and is verified by d8w3css's own
-   * ThemeSettingsSchemaTest. A released d8w3css older than that schema must not
-   * fail this theme's test. This theme's own amunet.settings stays fully strict.
+   * ThemeSettingsSchemaTest. A released d8w3css older than that schema must
+   * not fail this theme's test. This theme's own amunet.settings stays fully
+   * strict.
    */
   private const BASE_THEME_SETTINGS = 'drupal8_w3css_theme.settings';
 
