@@ -11,6 +11,7 @@ them.
   [drupal.org/project/issues/amunet](https://www.drupal.org/project/issues/amunet)
 - Documentation:
   [docs.flashwebcenter.com/amunet](https://docs.flashwebcenter.com/amunet)
+- Live demo: [amunet.flashwebcenter.com](https://amunet.flashwebcenter.com)
 
 
 ## Requirements

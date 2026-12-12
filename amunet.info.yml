@@ -3,7 +3,7 @@ package: W3CSS
 type: theme
 base theme: drupal8_w3css_theme
 core_version_requirement: ^11.3 || ^12
-description: 'Provides a W3CSS Theme sub-theme with a compact header: a menu button opens the menus in a side panel, and a search button opens a search panel.'
+description: 'Provides a W3CSS Theme sub-theme with a compact header: a menu button opens the menus in a side panel, and a search button opens a search panel. <a href="https://docs.flashwebcenter.com/amunet">Documentation</a>, <a href="https://amunet.flashwebcenter.com">Live demo</a>'
 
 libraries:
   - amunet/amunet-theme-global
